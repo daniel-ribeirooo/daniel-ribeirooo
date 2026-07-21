@@ -4,11 +4,11 @@
 
 Sou um profissional de TI apaixonado por tecnologia e aprendizado contínuo. Atualmente atuo na área de Service Desk, adquirindo experiência em suporte técnico, administração de ambientes Windows, Active Directory, e automação com PowerShell.
 
-Atualmente estou cursando Análise e Desenvolvimento de Sistemas e direcionando meus estudos para Infraestrutura, Redes, Cloud e Segurança da Informação, buscando evoluir para desafios cada vez maiores na área de tecnologia.
+Atualmente estou cursando Análise e Desenvolvimento de Sistemas, buscando evoluir para desafios cada vez maiores na área de tecnologia.
 
 ---
 
-### 🛠️ Tecnologias & Linguagens Conhecidas
+### 🛠️ Tecnologias e Ferramentas
 
 | Categoria | Tecnologias |
 | :--- | :--- |
@@ -30,11 +30,13 @@ Atualmente estou cursando Análise e Desenvolvimento de Sistemas e direcionando 
 
 ---
 
-### 📊 Estatísticas do Perfil
+## 📖 Minha jornada de aprendizado
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=jackdaniels1574&show_icons=true&theme=tokyonight&count_private=true" alt="Estatísticas do GitHub" height="160px"/>
-</p>
+- ☕ **Java** — 45%
+- ⚙️ **PowerShell** — 20%
+- 🖥️ **Windows / Active Directory** — 15%
+- 🌐 **Redes** — 10%
+- 🐍 **Python** — 10%
 
 ---
 
