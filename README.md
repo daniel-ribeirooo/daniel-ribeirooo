@@ -2,7 +2,7 @@
 
 ## 🚀 Sobre mim
 
-Sou um profissional de TI apaixonado por tecnologia e aprendizado contínuo. Atualmente atuo na área de Service Desk, adquirindo experiência em suporte técnico, administração de ambientes Windows, Active Directory, e automação com PowerShell.
+Sou um profissional de TI, atualmente atuo na área de Service Desk, adquirindo experiência em suporte técnico, administração de ambientes Windows, Active Directory, e automação com PowerShell.
 
 Atualmente estou cursando Análise e Desenvolvimento de Sistemas, buscando evoluir para desafios cada vez maiores na área de tecnologia.
 
