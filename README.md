@@ -18,7 +18,7 @@ Desenvolvedor em evolução contínua, combinando fundamentos de infraestrutura 
 
 ### 📁 Repositórios em Destaque
 
-*   **api-autorizador-cartao:** API REST simuladora de um motor de transações de crédito, construída em Java 17 com arquitetura em camadas (`Controller` e `Service`)[cite: 1], lógica de limite e conversão de moedas (USD).
+*   **api-autorizador-cartao:** API REST simuladora de um motor de transações de crédito, construída em Java 17 com arquitetura em camadas (`Controller` e `Service`), lógica de limite e conversão de moedas (USD).
 *   **santander-dev-week-2023-api:** API RESTful construída em Java 17 com Spring Boot 3 durante o bootcamp da Digital Innovation One.
 *   **trilha-python-dio / SDW2023:** Estudos práticos de desenvolvimento de scripts, lógica e manipulação de dados em ambientes Python e Jupyter Notebook.
 *   **Jogo_pong / calcular_numero_pares:** Projetos iniciais voltados à lógica de programação, interfaces e estilização de layouts com CSS.
@@ -35,5 +35,5 @@ Desenvolvedor em evolução contínua, combinando fundamentos de infraestrutura 
 
 ### 📫 Contato
 
-- **LinkedIn:** [Acesse meu LinkedIn](https://linkedin.com/in/seu-linkedin-aqui)
+- **LinkedIn:** [Acesse meu LinkedIn](www.linkedin.com/in/daniel-ribeiro-da-silvaa)
 - **E-mail:** daniel.ribeiro@exemplo.com
