@@ -1,8 +1,10 @@
 # 👨‍💻 Daniel Ribeiro
 
-### **Estudante de Engenharia Backend & DevOps**
+## 🚀 Sobre mim
 
-Desenvolvedor em evolução contínua, combinando fundamentos de infraestrutura com projetos práticos de backend e automação. Participante ativo de bootcamps e projetos práticos voltados para arquitetura de software e boas práticas.
+Sou um profissional de TI apaixonado por tecnologia e aprendizado contínuo. Atualmente atuo na área de Service Desk, adquirindo experiência em suporte técnico, administração de ambientes Windows, Active Directory, e automação com PowerShell.
+
+Atualmente estou cursando Análise e Desenvolvimento de Sistemas e direcionando meus estudos para Infraestrutura, Redes, Cloud e Segurança da Informação, buscando evoluir para desafios cada vez maiores na área de tecnologia.
 
 ---
 
