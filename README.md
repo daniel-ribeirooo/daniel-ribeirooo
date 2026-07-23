@@ -25,7 +25,7 @@ Atualmente estou cursando Análise e Desenvolvimento de Sistemas, buscando evolu
 
 *   **api-autorizador-cartao:** API REST simuladora de um motor de transações de crédito, construída em Java 17 com arquitetura em camadas (`Controller` e `Service`), lógica de limite e conversão de moedas (USD).
 *   **santander-dev-week-2023-api:** API RESTful construída em Java 17 com Spring Boot 3 durante o bootcamp da Digital Innovation One.
-*   **trilha-python-dio / SDW2023:** Estudos práticos de desenvolvimento de scripts, lógica e manipulação de dados em ambientes Python e Jupyter Notebook.
+*   **Sistema-bancario** Projeto prático desenvolvido para consolidar e exercitar **Lógica de Programação**, **Orientação a Objetos (POO)**, **Tratamento de Exceções Customizadas**, **Coleções (Collections)** e **Persistência de Arquivos** em Java puro., 
 *   **Jogo_pong / calcular_numero_pares:** Projetos iniciais voltados à lógica de programação, interfaces e estilização de layouts com CSS.
 
 ---
